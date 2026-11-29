@@ -11,7 +11,7 @@ Nivel2::Nivel2(Atenea *atenea, const ConfiguracionDificultad& config)
                            config.adelantoInicial, config.tasaAprendizaje))
 
 {
-    objetos.push_back(new Objeto(150.0f, 400.0f, TipoObjeto::Oro));
+    objetos.push_back(new Objeto(190.0f, 400.0f, TipoObjeto::Oro));
     objetos.push_back(new Objeto(700.0f, 400.0f, TipoObjeto::Llave));
 
     obstaculos.push_back(new Remolino(400.0f, 300.0f, 100.0f, config.omegaRemolino));
