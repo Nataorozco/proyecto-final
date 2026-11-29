@@ -42,7 +42,7 @@ void Aprendizaje::corregir(const Intento& intento)
 
     if (adelanto < 0.0f)
         adelanto = 0.0f;
-    if (adelanto = ADELANTO_MAXIMO)
+    if (adelanto > ADELANTO_MAXIMO)
         adelanto = ADELANTO_MAXIMO;
 }
 
