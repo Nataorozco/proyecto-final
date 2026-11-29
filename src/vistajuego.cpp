@@ -314,7 +314,7 @@ void VistaJuego::cargarNivel2()
         if (objeto->getTipo() == TipoObjeto::Llave)
             dibujo = QPixmap(QString(RUTA_ASSETS) + "/sprites/nivel-2/llave.png").scaledToHeight(100);
         else
-            dibujo = QPixmap(QString(RUTA_ASSETS) + "/sprites/nivel-2/oro.png").scaledToHeight(80);
+            dibujo = QPixmap(QString(RUTA_ASSETS) + "/sprites/nivel-2/oro.png").scaledToHeight(40);
         QGraphicsPixmapItem *item = escena->addPixmap(dibujo);
         item->setPos(objeto->getX() - dibujo.width()/ 2,
                      objeto->getY() - dibujo.height());
